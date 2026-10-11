@@ -159,5 +159,5 @@ I founded [Algorithmia SE](https://www.algorithmia-se.com/), which began as an A
 ---
 
 <div align="center">
-  <sub>A Beautiful Mind · Lagos, Nigeria</sub>
+  <sub>A Beautiful Mind 🌼 · Lagos, Nigeria</sub>
 </div>
