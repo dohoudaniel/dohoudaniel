@@ -102,7 +102,7 @@ I build the backend of [Lune](https://lunehire.com), a hiring platform where peo
 
 I contributed to the [Fedora Project](https://fedoraproject.org) during the Outreachy May 2026 contribution phase, working on Ramalama's RAG pipeline. I was not selected for the internship; the contributions are in the public issue threads.
 
-I founded [Algorithmia SE](https://www.algorithmia-se.com/), which began as an ALX study group and is now a 1,000+ member open source engineering community. Smart ATS started there.
+I founded [Algorithmia SE](https://www.algorithmia-se.com/), which began as an ALX study group and is now a 300+ member open source engineering community. Smart ATS started there.
 
 <div align="center">
 
