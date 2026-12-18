@@ -6,7 +6,7 @@ Python · Django · PostgreSQL · Celery · Redis · Docker
 
 Lagos, Nigeria (UTC+1) · open to remote roles · [Portfolio](https://dohoudanielfavour.me) · [LinkedIn](https://linkedin.com/in/dohoudanielfavour) · [Email](mailto:dohoudanielfavour@gmail.com)
 
-### My Work
+### Selected work
 
 - **[Lune](https://lunehire.com)**: hiring platform with proctored assessments, 400+ users. LLM calls fail over across four providers behind circuit breakers.
 - **[Ìtọ́ni](https://itoni.vercel.app)**: clinic follow-up instructions in Swahili, as text and voice. 1st place, Build With NKENNEAi.
@@ -16,11 +16,8 @@ Lagos, Nigeria (UTC+1) · open to remote roles · [Portfolio](https://dohoudanie
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=light&perline=11" />
-  <img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11" />
-</picture>
+<img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11#gh-dark-mode-only" />
+<img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=light&perline=11#gh-light-mode-only" />
 
 ### Activity
 
