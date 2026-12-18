@@ -2,7 +2,13 @@
 
 I'm a backend engineer in Lagos. I build the parts of a product that have to hold when an AI provider goes down or a billing call fails halfway. [Lune](https://lunehire.com) runs on that for 400+ users.
 
-Open to remote roles (UTC+1) · [Portfolio](https://dohoudanielfavour.me) · [LinkedIn](https://linkedin.com/in/dohoudanielfavour) · [Email](mailto:dohoudanielfavour@gmail.com)
+Open to remote roles (UTC+1).
+
+<a href="https://dohoudanielfavour.me"><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/portfolio.svg" height="32" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/dohoudanielfavour"><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/linkedin.svg" height="32" alt="LinkedIn" /></a>
+<a href="https://x.com/DohouDaniel10"><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/x.svg" height="32" alt="X" /></a>
+<a href="https://dohoudanielfavour.hashnode.dev"><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/blog.svg" height="32" alt="Blog" /></a>
+<a href="mailto:dohoudanielfavour@gmail.com"><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/email.svg" height="32" alt="Email" /></a>
 
 ### Selected work
 
