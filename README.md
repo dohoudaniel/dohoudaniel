@@ -1,10 +1,10 @@
-# Daniel Favour Dohou
+# I design for what goes wrong.
 
-**Backend software engineer. I design for what goes wrong.**
+I'm a backend engineer in Lagos. I build the parts of a product that have to hold when an AI provider goes down or a billing call fails halfway. [Lune](https://lunehire.com) runs on that for 400+ users.
 
 Python · Django · PostgreSQL · Celery · Redis · Docker
 
-Lagos, Nigeria (UTC+1) · open to remote roles · [Portfolio](https://dohoudanielfavour.me) · [LinkedIn](https://linkedin.com/in/dohoudanielfavour) · [Email](mailto:dohoudanielfavour@gmail.com)
+Open to remote roles (UTC+1) · [Portfolio](https://dohoudanielfavour.me) · [LinkedIn](https://linkedin.com/in/dohoudanielfavour) · [Email](mailto:dohoudanielfavour@gmail.com)
 
 ### Selected work
 
@@ -16,15 +16,14 @@ Lagos, Nigeria (UTC+1) · open to remote roles · [Portfolio](https://dohoudanie
 
 ### Stack
 
-<img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11#gh-dark-mode-only" />
-<img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=light&perline=11#gh-light-mode-only" />
+<img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11" />
 
 ### Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=D1D5DB&custom_title=GitHub%20activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=2563EB&icon_color=2563EB&text_color=374151&custom_title=GitHub%20activity" />
-  <img alt="GitHub stats for dohoudaniel" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=D1D5DB&custom_title=GitHub%20activity" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=D1D5DB" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=2563EB&icon_color=2563EB&text_color=374151" />
+  <img alt="GitHub stats for dohoudaniel" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dohoudaniel&show_icons=true&include_all_commits=true&count_private=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=D1D5DB" />
 </picture>
 
 <picture>
