@@ -1,4 +1,4 @@
-# I design for what goes wrong.
+<h1><img src="https://raw.githubusercontent.com/dohoudaniel/dohoudaniel/main/assets/headline.svg" alt="I design for what goes wrong." height="48" /></h1>
 
 I'm a backend engineer in Lagos. I build the parts of a product that have to hold when an AI provider goes down or a billing call fails halfway. [Lune](https://lunehire.com) runs on that for 400+ users.
 
