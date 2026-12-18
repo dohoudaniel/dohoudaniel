@@ -2,8 +2,6 @@
 
 I'm a backend engineer in Lagos. I build the parts of a product that have to hold when an AI provider goes down or a billing call fails halfway. [Lune](https://lunehire.com) runs on that for 400+ users.
 
-Python · Django · PostgreSQL · Celery · Redis · Docker
-
 Open to remote roles (UTC+1) · [Portfolio](https://dohoudanielfavour.me) · [LinkedIn](https://linkedin.com/in/dohoudanielfavour) · [Email](mailto:dohoudanielfavour@gmail.com)
 
 ### Selected work
@@ -17,6 +15,8 @@ Open to remote roles (UTC+1) · [Portfolio](https://dohoudanielfavour.me) · [Li
 ### Stack
 
 <img alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, AWS, GitHub Actions, TypeScript, React, Next.js" src="https://skillicons.dev/icons?i=py,django,fastapi,postgres,redis,docker,aws,githubactions,ts,react,nextjs&theme=dark&perline=11" />
+
+Plus Celery and Django REST Framework.
 
 ### Activity
 
